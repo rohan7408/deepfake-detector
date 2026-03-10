@@ -1,0 +1,5 @@
+torch
+torchvision
+opencv-python
+facenet-pytorch
+tqdm
