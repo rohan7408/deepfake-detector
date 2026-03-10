@@ -1,3 +1,9 @@
+ python -m venv venv
+ venv\Scripts\activate
+ source venv/bin/activate
+pip install -r requirements.txt
+ 
+ 
  & "c:\personal\project\College projects\deepfake_detector\venv\Scripts\Activate.ps1"
 
- python src\app.py
+ python app.py
