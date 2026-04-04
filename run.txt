@@ -4,6 +4,6 @@
 pip install -r requirements.txt
  
  
- & "c:\personal\project\College projects\deepfake_detector\venv\Scripts\Activate.ps1"
+ & "\deepfake_detector\venv\Scripts\Activate.ps1"
 
  python app.py
